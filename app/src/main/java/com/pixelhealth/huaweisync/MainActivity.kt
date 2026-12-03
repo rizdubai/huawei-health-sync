@@ -272,12 +272,10 @@ private fun GuideTab() {
             Text("How to Export Historical Huawei Health Data", style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(6.dp))
             Text(
-                "1. Open Huawei Health → Me → Settings → Privacy Center → Request Your Data.
-" +
-                "2. Select Health and set a ZIP password.
-" +
-                "3. Download the ZIP from Huawei's email link and select it on the Sync tab."
-            )
+             "1. Open Huawei Health → Me → Settings → Privacy Center → Request Your Data.\n" +
+             "2. Select Health and set a ZIP password.\n" +
+             "3. Download the ZIP from Huawei's email link and select it on the Sync tab."
+         )
         }
         item {
             Text("About ECG & Health Connect", style = MaterialTheme.typography.titleMedium)
